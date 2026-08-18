@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-theme0: #F5F7F8;
+    --color-theme1: #FCDE70;
+    --color-theme2: #E8B86D;
+    --color-theme3: #185519;
+    --color-theme4: #2E2910;
+}
+
+@layer components {
+    .header-button {
+        @apply bg-theme0 rounded-2xl w-30 font-bold mx-3 my-1 p-2 hover:bg-theme1
+    }
+
+    .header-container {
+        @apply w-full h-fit bg-theme2 p-3 rounded-b-2xl flex items-center justify-between sticky
+    }
+
+    .header-logo {
+        @apply w-10 h-10 object-contain ml-10
+    }
+}

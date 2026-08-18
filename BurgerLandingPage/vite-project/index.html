@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="/src/styles.css" rel="stylesheet">
+  <title>Yummerz</title>
+</head>
+
+<body class="bg-theme0">
+  <div class="header-container">
+    <img src="/src/assets/burger-logo.png" class="header-logo">
+
+    <div class="flex justify-between bg-theme2 p-3 rounded-2xl">
+      <div class="group relative">
+        <button class="header-button">Home</button>
+        <div>Dropdown</div>
+      </div>
+      <button class="header-button">Menu</button>
+      <button class="header-button">Catalogue</button>
+
+
+    </div>
+
+    <div>
+      <button class="bg-theme0 mx-2 my-1 p-3 font-sans font-extrabold text-theme4 rounded-2xl hover:shadow-xl"> Login
+      </button>
+      <button class="bg-theme4 mx-2 my-1 p-3 font-sans font-extrabold text-theme0 rounded-2xl hover:shadow-xl"> Sign
+        Up</button>
+    </div>
+
+  </div>
+
+
+  <!-- <div class="mx-2 my-4 w-full bg-violet-500 p-3 text-2xl dark:bg-amber-950 rounded-2xl">
+    <h1 class="rounded-xl bg-amber-300 text-center text-3xl font-semibold dark:hidden p-5">Lorem Ipsum</h1>
+    <h1
+      class="hidden bg-cyan-700 font-mono text-4xl font-extrabold text-amber-50 dark:block text-center p-5 rounded-2xl">
+      The Quick Brown Fox</h1>
+
+    <button id="toggleDark"
+      class="px-4 py-2 text-sm font-medium mt-8 text-white dark:text-gray-600 dark:bg-blue-100 rounded-md bg-amber-800"
+      onclick="document.body.classList.toggle('dark')">Toggle Dark Mode</button>
+  </div> -->
+
+  <script type="text/javascript">
+    document.addEventListener("DOMContentLoaded", () => {
+      const toggleDark = document.getElementById('toggleDark')
+      toggleDark.addEventListener('click', function () {
+        if (document.documentElement.classList.includes('dark')) {
+          document.documentElement.classList.remove('dark')
+        } else {
+          document.documentElement.classList.add('dark')
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
